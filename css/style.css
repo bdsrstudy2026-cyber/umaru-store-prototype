@@ -1,0 +1,834 @@
+/* =====================================================
+   UMARU STORE - Hoja de estilos única
+   Colores de la marca:
+   naranja  #ef8958
+   fondo    #f9fbfb
+   gris     #ededed
+   texto    #1f1f1f
+   ===================================================== */
+
+
+/* ---------- 1. Base ---------- */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f1f1f;
+    line-height: 1.6;
+    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: 'Urbanist', Arial, Helvetica, sans-serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.txt-center {
+    text-align: center;
+}
+
+/* Foco visible para quien navega con teclado */
+a:focus-visible,
+button:focus-visible,
+.carousel-control-prev:focus-visible,
+.carousel-control-next:focus-visible {
+    outline: 3px solid #1f1f1f;
+    outline-offset: 3px;
+}
+
+/* Enlace para saltar el menú (lectores de pantalla y teclado) */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    z-index: 300;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+/* Oculta algo a la vista pero lo deja disponible para lectores de pantalla */
+.oculto-visual {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* Título con rayita naranja debajo */
+.titulo::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin: 14px auto 0;
+    border-radius: 2px;
+    background-color: #ef8958;
+}
+
+
+/* ---------- 2. Cabecera y menú ---------- */
+
+.container-menu {
+    background-color: #f9fbfb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 6px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#umaru {
+    width: 76px;
+}
+
+.title-logo {
+    display: block;
+    margin-top: 2px;
+    padding: 3px 10px;
+    border-radius: 5px;
+    background-color: #ef8958;
+    color: #1f1f1f;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.menu-items {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.menu-items a {
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.menu-items a:hover {
+    background-color: #fbe0d1;
+}
+
+.menu-items a[aria-current="page"] {
+    background-color: #ef8958;
+}
+
+/* Botón de hamburguesa: solo se ve en pantallas pequeñas */
+.menu-boton {
+    display: none;
+    padding: 6px;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    cursor: pointer;
+}
+
+.icon-menu {
+    width: 36px;
+    height: 36px;
+    display: block;
+}
+
+
+/* ---------- 3. Botón principal ---------- */
+
+.boton-explora {
+    display: inline-block;
+    padding: 10px 26px;
+    border: 2px solid #ef8958;
+    border-radius: 20px;
+    background-color: #ef8958;
+    color: #1f1f1f;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.boton-explora:hover {
+    background-color: transparent;
+    color: #c4571c;
+}
+
+
+/* ---------- 4. Inicio (home) ---------- */
+
+.carousel-item img {
+    width: 100%;
+    height: 70vh;
+    min-height: 280px;
+    max-height: 620px;
+    object-fit: cover;
+}
+
+.section-container {
+    min-height: 90vh;
+}
+
+.section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 6%;
+}
+
+.section-grid > div {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.section-grid p {
+    margin: 18px 0 26px;
+    font-size: 1.1rem;
+}
+
+.fondo-gris {
+    background-color: #ededed;
+}
+
+.img-home {
+    display: block;
+    width: 100%;
+    border-radius: 45px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ---------- 5. Páginas internas: encabezado de página ---------- */
+
+.cabecera-pagina {
+    padding: 50px 6% 10px;
+}
+
+.cabecera-pagina p {
+    max-width: 600px;
+    margin: 18px auto 0;
+    font-size: 1.1rem;
+}
+
+
+/* ---------- 6. Género ---------- */
+
+.container__genero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 6% 70px;
+}
+
+.tarjeta-genero {
+    position: relative;
+    flex: 1 1 280px;
+    max-width: 340px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-genero img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    max-height: 520px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.tarjeta-genero:hover img {
+    transform: scale(1.06);
+}
+
+.tarjeta-genero figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 50px 20px 18px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    color: #ffffff;
+    font-family: 'Urbanist', Arial, Helvetica, sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+
+/* ---------- 7. Tipo de prenda ---------- */
+
+.cuadrado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 5% 70px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #ef8958;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+}
+
+.tarjeta img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.tarjeta-cuerpo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+}
+
+.tarjeta-titulo {
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+
+.tarjeta-texto {
+    flex: 1;
+    font-size: 0.95rem;
+}
+
+.btn-tarjeta {
+    align-self: flex-start;
+    margin-top: 6px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    font-weight: 700;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-tarjeta:hover {
+    background-color: #ffffff;
+    color: #1f1f1f;
+}
+
+
+/* ---------- 8. Closet (galería) ---------- */
+
+.galeria-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 230px;
+    grid-auto-flow: dense;
+    gap: 14px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 5% 70px;
+}
+
+.galeria-container > div {
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #ededed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.galeria-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.galeria-container img:hover {
+    transform: scale(1.12);
+}
+
+/* Las fotos grandes ocupan más espacio en la cuadrícula */
+.foto9 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.foto10 {
+    grid-column: span 3;
+}
+
+.foto11 {
+    grid-column: span 5;
+}
+
+
+/* ---------- 9. Arma tu outfit (carrusel 3D) ---------- */
+
+.carrusel-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0 70px;
+    overflow-x: hidden;
+    background-color: #f9fbfb;
+    font-family: 'Urbanist', Arial, Helvetica, sans-serif;
+}
+
+.container-carrusel {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform-style: preserve-3d;
+}
+
+.cards-carrusel {
+    position: relative;
+    width: 430px;
+    height: 640px;
+    margin-bottom: 20px;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+
+.cards-carrusel label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 430px;
+    height: 100%;
+    margin: auto;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.55s ease;
+}
+
+.card-carrusel {
+    height: 100%;
+    padding: 30px 35px;
+    border-radius: 10px;
+    background-color: #ef8958;
+}
+
+.card-carrusel .image {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-carrusel .image img {
+    width: 86%;
+    height: 220px;
+    margin-top: 10px;
+    border-radius: 5px;
+    box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.5);
+    object-fit: cover;
+}
+
+.dots {
+    text-align: center;
+}
+
+.dots div {
+    width: 10px;
+    height: 10px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.dots div:nth-child(1) {
+    background-color: #fad00c;
+}
+
+.dots div:nth-child(2) {
+    background-color: #5b85f9;
+}
+
+.dots div:nth-child(3) {
+    background-color: #000000;
+}
+
+.infos {
+    padding-top: 30px;
+    text-align: end;
+}
+
+.infos span {
+    display: block;
+}
+
+.infos .name {
+    margin-bottom: 14px;
+    padding-left: 15%;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #1f1f1f;
+}
+
+.infos .lorem {
+    font-size: 15.5px;
+    letter-spacing: 0.5px;
+    color: #2b2b2b;
+}
+
+.btn-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 54px;
+    margin: 26px auto;
+    border-radius: 5px;
+    background-color: #eceaed;
+    color: #1f1f1f;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    transition: background-color 0.5s;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 6px;
+}
+
+.socials i {
+    font-size: 25px;
+    color: #404457;
+    transition: color 0.5s;
+}
+
+/* Posiciones de las tarjetas según la opción marcada.
+   Lejos del centro (izquierda y derecha) */
+#s1:checked ~ .cards-carrusel #slide4,
+#s2:checked ~ .cards-carrusel #slide5,
+#s3:checked ~ .cards-carrusel #slide1,
+#s4:checked ~ .cards-carrusel #slide2,
+#s5:checked ~ .cards-carrusel #slide3 {
+    transform: translate3d(-70%, 0, -220px);
+    box-shadow: 0 15px 35px 0 rgba(0, 0, 0, 0.45);
+}
+
+#s1:checked ~ .cards-carrusel #slide3,
+#s2:checked ~ .cards-carrusel #slide4,
+#s3:checked ~ .cards-carrusel #slide5,
+#s4:checked ~ .cards-carrusel #slide1,
+#s5:checked ~ .cards-carrusel #slide2 {
+    transform: translate3d(70%, 0, -220px);
+    box-shadow: 0 15px 35px 0 rgba(0, 0, 0, 0.45);
+}
+
+/* Cerca del centro */
+#s1:checked ~ .cards-carrusel #slide5,
+#s2:checked ~ .cards-carrusel #slide1,
+#s3:checked ~ .cards-carrusel #slide2,
+#s4:checked ~ .cards-carrusel #slide3,
+#s5:checked ~ .cards-carrusel #slide4 {
+    transform: translate3d(-35%, 0, -120px);
+    box-shadow: 0 20px 40px 0 rgba(0, 0, 0, 0.45);
+}
+
+#s1:checked ~ .cards-carrusel #slide2,
+#s2:checked ~ .cards-carrusel #slide3,
+#s3:checked ~ .cards-carrusel #slide4,
+#s4:checked ~ .cards-carrusel #slide5,
+#s5:checked ~ .cards-carrusel #slide1 {
+    transform: translate3d(35%, 0, -120px);
+    box-shadow: 0 20px 40px 0 rgba(0, 0, 0, 0.45);
+}
+
+/* Centro (tarjeta activa) */
+#s1:checked ~ .cards-carrusel #slide1,
+#s2:checked ~ .cards-carrusel #slide2,
+#s3:checked ~ .cards-carrusel #slide3,
+#s4:checked ~ .cards-carrusel #slide4,
+#s5:checked ~ .cards-carrusel #slide5 {
+    transform: translate3d(0, 0, 0);
+    box-shadow: 0 25px 50px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* Colores de la tarjeta activa */
+#s1:checked ~ .cards-carrusel #slide1 .btn-contact,
+#s2:checked ~ .cards-carrusel #slide2 .btn-contact,
+#s3:checked ~ .cards-carrusel #slide3 .btn-contact,
+#s4:checked ~ .cards-carrusel #slide4 .btn-contact,
+#s5:checked ~ .cards-carrusel #slide5 .btn-contact {
+    background-color: #fad00c;
+}
+
+#s1:checked ~ .cards-carrusel #slide1 .socials i,
+#s2:checked ~ .cards-carrusel #slide2 .socials i,
+#s3:checked ~ .cards-carrusel #slide3 .socials i,
+#s4:checked ~ .cards-carrusel #slide4 .socials i,
+#s5:checked ~ .cards-carrusel #slide5 .socials i {
+    color: #ffffff;
+}
+
+/* Foco del teclado sobre la tarjeta activa */
+#s1:focus-visible ~ .cards-carrusel #slide1 .card-carrusel,
+#s2:focus-visible ~ .cards-carrusel #slide2 .card-carrusel,
+#s3:focus-visible ~ .cards-carrusel #slide3 .card-carrusel,
+#s4:focus-visible ~ .cards-carrusel #slide4 .card-carrusel,
+#s5:focus-visible ~ .cards-carrusel #slide5 .card-carrusel {
+    outline: 3px solid #1f1f1f;
+    outline-offset: 4px;
+}
+
+
+/* ---------- 10. Contáctanos ---------- */
+
+.contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    padding: 60px 6%;
+    background-color: #ededed;
+}
+
+.contacto p {
+    max-width: 520px;
+    margin-top: 18px;
+    font-size: 1.1rem;
+}
+
+.social-media {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 36px;
+}
+
+.red-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 160px;
+    padding: 24px 10px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.red-social:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
+}
+
+.redes {
+    width: 72px;
+    height: 72px;
+}
+
+
+/* ---------- 11. Pie de página ---------- */
+
+footer {
+    padding: 20px 10px;
+    background-color: #ef8958;
+    font-size: 0.95rem;
+}
+
+
+/* ---------- 12. Responsive ---------- */
+
+@media screen and (max-width: 992px) {
+
+    /* Menú desplegable */
+    .menu-boton {
+        display: block;
+    }
+
+    .menu-items {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 4% 16px;
+        background-color: #f9fbfb;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu-items.abierto {
+        display: flex;
+    }
+
+    .menu-items a {
+        padding: 14px 16px;
+    }
+
+    /* Galería en 2 columnas */
+    .galeria-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 200px;
+    }
+
+    .foto9,
+    .foto10,
+    .foto11 {
+        grid-column: span 2;
+    }
+
+    /* Secciones en una sola columna */
+    .section-container {
+        min-height: 0;
+    }
+
+    .section-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 50px 6%;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    /* Carrusel de outfits: tarjetas una debajo de otra */
+    .cards-carrusel {
+        width: 100%;
+        max-width: 430px;
+        height: auto;
+        perspective: none;
+        transform-style: flat;
+    }
+
+    .cards-carrusel label {
+        position: static;
+        display: block;
+        width: auto;
+        height: auto;
+        margin-bottom: 20px;
+        transition: none;
+    }
+
+    .container-carrusel {
+        padding: 0 4%;
+        transform-style: flat;
+    }
+
+    #slide1,
+    #slide2,
+    #slide3,
+    #slide4,
+    #slide5 {
+        transform: none !important;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25) !important;
+    }
+
+    .btn-contact {
+        background-color: #fad00c;
+    }
+
+    .socials i {
+        color: #ffffff;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    .img-home {
+        border-radius: 30px;
+    }
+
+    .galeria-container {
+        grid-auto-rows: 160px;
+    }
+
+    .infos .name {
+        padding-left: 0;
+        font-size: 24px;
+    }
+}
+
+/* Respeta a quien prefiere menos animaciones */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
