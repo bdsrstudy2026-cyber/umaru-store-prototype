@@ -10,7 +10,7 @@ Sitio web de **Umaru Store**, una tienda de ropa aesthetic y oversize. Es el pro
 
 | Inicio | Tipo de prenda | Armá tu outfit |
 | --- | --- | --- |
-| ![Inicio](docs/imgs/Inicio.png) | ![Tipo de prenda](docs/imgs/tipo-de-prenda.png) | ![Armá tu outfit](docs/imgs/arma-tu-outfit.png) |
+| ![Inicio](docs/imgs/Inicio.jpeg) | ![Tipo de prenda](docs/imgs/tipo-de-prenda.png) | ![Armá tu outfit](docs/imgs/arma-tu-outfit.png) |
 
 <!-- Sube tus capturas a docs/imgs/ y ajusta estos nombres, respetando mayúsculas y extensión -->
 
